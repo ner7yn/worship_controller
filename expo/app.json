@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "WorshipControl",
+    "slug": "worship-control",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a0a0f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.worshipcontrol.app",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "WorshipControl needs local network access to communicate with Ableton Live via OSC."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0f"
+      },
+      "package": "com.worshipcontrol.app",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_WIFI_STATE"]
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "worshipcontrol",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

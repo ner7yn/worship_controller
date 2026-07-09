@@ -1,0 +1,15 @@
+{
+  "name": "worship-control-max",
+  "version": "1.0.0",
+  "description": "Node for Max dependencies for WorshipControl",
+  "main": "js/osc.js",
+  "dependencies": {
+    "max-api": "^1.0.3",
+    "osc": "^2.4.4"
+  },
+  "scripts": {
+    "install-deps": "npm install"
+  },
+  "author": "WorshipControl",
+  "license": "MIT"
+}
